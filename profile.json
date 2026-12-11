@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "login": "vasimshaikh2705",
+  "seed": "#040B0C",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm Vasim! 👋",
+    "name": "Abdul Vasim Shaikh",
+    "subtitle": "Technology & Digital Transformation Leader\nFounder at MyVentis Technologies",
+    "typing": true,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Bengaluru, Karnataka, India"
+      },
+      {
+        "icon": "terminal",
+        "label": "Cloud • DevOps • QA • AI"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Technology Leadership"
+      },
+      {
+        "icon": "work",
+        "label": "15+ years across IT operations, infrastructure, software testing, cloud engineering and technology delivery."
+      },
+      {
+        "icon": "cloud",
+        "label": "Cloud, DevOps & Engineering"
+      },
+      {
+        "icon": "work",
+        "label": "Working with multi-cloud environments, CI/CD, infrastructure automation, software quality and deployment practices."
+      },
+      {
+        "icon": "account_tree",
+        "label": "Business & Digital Transformation"
+      },
+      {
+        "icon": "work",
+        "label": "Currently building MyVentis Technologies, focusing on software solutions, AI automation, digital experiences and business workflows."
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "cloud",
+            "label": "AWS"
+          },
+          {
+            "icon": "brand:googlecloud",
+            "label": "Google Cloud"
+          },
+          {
+            "icon": "cloud",
+            "label": "Azure"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:kubernetes",
+            "label": "Kubernetes"
+          },
+          {
+            "icon": "brand:terraform",
+            "label": "Terraform"
+          },
+          {
+            "icon": "brand:ansible",
+            "label": "Ansible"
+          }
+        ]
+      },
+      {
+        "title": "DevOps & Infrastructure ",
+        "items": [
+          {
+            "icon": "brand:jenkins",
+            "label": "Jenkins"
+          },
+          {
+            "icon": "brand:github",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:gitlab",
+            "label": "GitLab CI"
+          },
+          {
+            "icon": "brand:sonarqubecloud",
+            "label": "SonarQube"
+          },
+          {
+            "icon": "brand:prometheus",
+            "label": "Prometheus"
+          },
+          {
+            "icon": "brand:grafana",
+            "label": "Grafana"
+          },
+          {
+            "icon": "brand:gnubash",
+            "label": "Bash"
+          }
+        ]
+      },
+      {
+        "title": "Testing & QA",
+        "items": [
+          {
+            "icon": "brand:selenium",
+            "label": "Selenium"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:postman",
+            "label": "Postman"
+          },
+          {
+            "icon": "brand:mysql",
+            "label": "SQL"
+          },
+          {
+            "icon": "api",
+            "label": "REST API"
+          },
+          {
+            "icon": "brand:apachejmeter",
+            "label": "Apache JMeter"
+          }
+        ]
+      },
+      {
+        "title": "Programming & Data",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          }
+        ]
+      },
+      {
+        "title": "Technology",
+        "items": [
+          {
+            "icon": "automation",
+            "label": "AI Automation"
+          },
+          {
+            "icon": "account_tree",
+            "label": "Agentic AI Workflows"
+          },
+          {
+            "icon": "autoplay",
+            "label": "Workflow Automation"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "ci-cd-java-maven-docker",
+      "Application-Tracking-System",
+      "Image-Resizing-project-on-aws",
+      "jenkins-node-ci-demo",
+      "devops-exercises",
+      "k8_for_beginners"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "work",
+        "url": "https://www.linkedin.com/in/abdul-vasim-shaikh-82a1bb160/"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "vasim.shaikh2705@gmail.com"
+      },
+      {
+        "icon": "brand:facebook",
+        "url": "https://www.facebook.com/people/MyVentis-Technologies/61596462910307/"
+      },
+      {
+        "icon": "brand:instagram",
+        "url": "https://www.instagram.com/myventistechnologies/"
+      },
+      {
+        "icon": "work",
+        "url": "https://www.linkedin.com/company/myventis-technologies-pvt-ltd/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://example.com",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  },
+  "theme": "arcticDeveloper"
+}

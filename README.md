@@ -1,34 +1,27 @@
-# Hi there, I'm Vasim! 👋
-## ☁️ Senior Cloud & DevOps Architect | 14+ Years Experience
+<div align="center">
 
-🔭 **I’m currently working on:** Architecting Multi-Cloud (AWS/GCP/Azure) environments and implementing Agentic AI workflows for automation.<br>
-👯 **I’m looking to collaborate on:** Enterprise-scale DevSecOps transformations and Cloud Cost Optimization strategies.<br>
-🤝 **I’m looking for help with:** Advanced patterns for Agentic AI self-healing mechanisms.<br>
-🌱 **I’m currently learning:** Advanced Zero Trust Security architectures and evolving AI-driven DevOps practices.<br>
-💬 **Ask me about:** Reducing release cycles by 60%, migrating monoliths to Microservices, and Kubernetes (EKS/AKS).<br>
-⚡ **Fun fact:** I've spent 14+ years in IT, evolving from Tech Support to Lead Architect—I know the stack from the cables up!
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Vasim! 👋 Abdul Vasim Shaikh"></picture>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/abdul-vasim-shaikh-82a1bb160/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:vasim.shaikh2705@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<a href="https://www.linkedin.com/in/abdul-vasim-shaikh-82a1bb160/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="auto" alt="work"></picture></a>&nbsp;<a href="vasim.shaikh2705@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="auto" alt="gmail"></picture></a>&nbsp;<a href="https://www.facebook.com/people/MyVentis-Technologies/61596462910307/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="auto" alt="facebook"></picture></a>&nbsp;<a href="https://www.instagram.com/myventistechnologies/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="auto" alt="instagram"></picture></a>&nbsp;<a href="https://www.linkedin.com/company/myventis-technologies-pvt-ltd/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-5-dark.svg"><img src="assets/social-5-light.svg" width="auto" alt="work"></picture></a>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-### 🛠️ Core Competencies & Tech Stack
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
+<a href="https://github.com/vasimshaikh2705/ci-cd-java-maven-docker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ci-cd-java-maven-docker-dark.svg"><img src="assets/project-ci-cd-java-maven-docker-light.svg" width="49%" alt="ci-cd-java-maven-docker"></picture></a>&nbsp;<a href="https://github.com/vasimshaikh2705/Application-Tracking-System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-application-tracking-system-dark.svg"><img src="assets/project-application-tracking-system-light.svg" width="49%" alt="Application-Tracking-System"></picture></a>
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
+<a href="https://github.com/vasimshaikh2705/Image-Resizing-project-on-aws"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-image-resizing-project-on-aws-dark.svg"><img src="assets/project-image-resizing-project-on-aws-light.svg" width="49%" alt="Image-Resizing-project-on-aws"></picture></a>&nbsp;<a href="https://github.com/vasimshaikh2705/jenkins-node-ci-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-jenkins-node-ci-demo-dark.svg"><img src="assets/project-jenkins-node-ci-demo-light.svg" width="49%" alt="jenkins-node-ci-demo"></picture></a>
 
----
+<a href="https://github.com/vasimshaikh2705/devops-exercises"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-devops-exercises-dark.svg"><img src="assets/project-devops-exercises-light.svg" width="49%" alt="devops-exercises"></picture></a>&nbsp;<a href="https://github.com/vasimshaikh2705/k8_for_beginners"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-k8-for-beginners-dark.svg"><img src="assets/project-k8-for-beginners-light.svg" width="49%" alt="k8_for_beginners"></picture></a>
 
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=vasimshaikh2705&theme=dark&hide_border=false" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+
+<a href="https://example.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/vasimshaikh2705?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
+
+<a href="https://git-canvas-pythosx.vercel.app/?from=vasimshaikh2705" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with GitCanvas by PythosX"></picture></a>
+
+</div>
